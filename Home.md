@@ -1,4 +1,4 @@
-#Welcome to the EstadisticasLFP wiki!
+# ¡Bienvenido a la wiki de EstadisticasLFP!
 
 El autor de este repositorio es Fernando de Castilla Parrilla.
 
